@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manimegalai Vijayarasa — Software Engineering &amp; IT Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Manimegalai Vijayarasa — 4th-year BSc (Hons) Information Technology undergraduate at the University of Vavuniya, Sri Lanka. Projects in AI, React Native, Full-Stack Web, and C#."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer src="scripts/data.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Primary Navigation">
+      <a class="brand" href="#top">
+        <span class="brand-mark">MV</span>
+        <span class="brand-text">Manimegalai Vijayarasa</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="resume.html" target="_blank" rel="noopener">Printable CV ↗</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="palette-trigger" type="button" title="Quick Command Palette">
+          <span>Quick Jump</span>
+          <span class="kbd kbd-hide-sm">Ctrl K</span>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme">
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Software Engineering &amp; IT Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="serif-accent">reliable</span> software across mobile, web &amp; AI.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Manimegalai Vijayarasa</strong>, a 4th-year BSc (Hons) in Information Technology
+            undergraduate at the <strong>University of Vavuniya</strong> (CGPA 3.4 / 4.0). I turn academic and
+            real-world challenges into structured full-stack applications, AI-powered assistants, and clean databases.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="resume.html" target="_blank" rel="noopener">View Printable CV</a>
+            <a class="btn btn-secondary" href="https://github.com/ManimegalaiVijayarasa" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta-row">
+            <span>📍 Jaffna / Vavuniya, Sri Lanka</span>
+            <span>🎓 University of Vavuniya · 2023–Present</span>
+            <span>⚡ IEEE Xtreme 17.0 &amp; 18.0</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile Highlights">
+          <div class="card-terminal-head">
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>candidate_snapshot.json</span>
+          </div>
+
+          <div class="highlight-grid" id="highlight-grid"></div>
+
+          <div class="focus-strip">
+            <strong>Core Engineering Focus:</strong>
+            React Native &amp; ReactJS · Node.js, ASP.NET Core &amp; Spring Boot · MongoDB, MySQL, Firebase &amp; SQL Server · Vector Search (Pinecone) &amp; GroqAI.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">01 / Selected Engineering Work</div>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <p class="section-desc">
+            Four end-to-end systems spanning AI mobile assistants, cross-platform apps, enterprise MIS workflows, and desktop game development.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-chip active" type="button" data-category="All">All Projects</button>
+          <button class="filter-chip" type="button" data-category="AI &amp; Mobile">AI &amp; Mobile</button>
+          <button class="filter-chip" type="button" data-category="Mobile">Mobile</button>
+          <button class="filter-chip" type="button" data-category="Full-Stack Web">Full-Stack Web</button>
+          <button class="filter-chip" type="button" data-category="Desktop &amp; Game">Desktop &amp; Game</button>
+        </div>
+
+        <div class="active-skill-banner" id="active-skill-banner">
+          <span id="active-skill-text"></span>
+          <button class="filter-chip" id="clear-skill-filter" type="button">Clear Skill Filter</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">02 / Technical Capability</div>
+            <h2 class="section-title">Skills &amp; Engineering Matrix</h2>
+          </div>
+          <p class="section-desc">
+            Click any highlighted skill with <span style="color: var(--accent);">↗</span> to filter the projects where it was applied in practice.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-groups" id="skill-groups"></div>
+
+          <aside class="soft-skills-card">
+            <div class="section-eyebrow" style="margin-bottom: 0.25rem;">Professional Strengths</div>
+            <h3 style="margin: 0; font-size: 1.2rem;">Soft Skills &amp; Work Ethic</h3>
+            <p style="margin: 0.45rem 0 0; font-size: 0.88rem; color: var(--text-muted);">
+              Honed across multi-member university software engineering teams and 24-hour IEEE Xtreme coding sprints.
+            </p>
+            <ul class="soft-skill-list" id="soft-skill-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Achievements & Certifications -->
+    <section id="credentials" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">03 / Academic Foundation</div>
+            <h2 class="section-title">Education, Achievements &amp; Certifications</h2>
+          </div>
+          <p class="section-desc">
+            Strong grounding in computer science fundamentals, algorithms, databases, and competitive programming.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <div>
+            <h3 style="margin: 0 0 1rem; font-size: 1rem; font-family: var(--font-mono); color: var(--text-dim);">
+              EDUCATION TIMELINE
+            </h3>
+            <div class="timeline" id="education-timeline"></div>
+          </div>
+
+          <div class="side-stack">
+            <div class="edu-card">
+              <h3 style="margin: 0; font-size: 1rem; font-family: var(--font-mono); color: var(--text-dim);">
+                ACHIEVEMENTS
+              </h3>
+              <div id="achievements-list"></div>
+            </div>
+
+            <div class="edu-card">
+              <h3 style="margin: 0; font-size: 1rem; font-family: var(--font-mono); color: var(--text-dim);">
+                CERTIFICATIONS
+              </h3>
+              <div id="certifications-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="section-eyebrow">04 / Let's Connect</div>
+            <h2 class="section-title" style="margin-bottom: 0.65rem;">
+              Ready to contribute to your engineering team.
+            </h2>
+            <p style="margin: 0; color: var(--text-muted); font-size: 0.95rem;">
+              Seeking a Software Engineering or IT Internship where I can apply full-stack, mobile, and database skills while learning from experienced engineers.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-row">
+                <div>
+                  <small>EMAIL</small>
+                  <span>megala0902@gmail.com</span>
+                </div>
+                <button class="icon-btn" id="copy-email-btn" type="button">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <small>PHONE</small>
+                  <span>+94 77 663 9949</span>
+                </div>
+                <button class="icon-btn" id="copy-phone-btn" type="button">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <small>LINKEDIN</small>
+                  <span>linkedin.com/in/manimegalai-vijayarasa</span>
+                </div>
+                <a
+                  class="icon-btn"
+                  href="https://www.linkedin.com/in/manimegalai-vijayarasa"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Visit ↗
+                </a>
+              </div>
+
+              <div id="github-contact-slot"></div>
+
+              <div class="contact-row">
+                <div>
+                  <small>LOCATION</small>
+                  <span>Mandan, Karanavai West, Karaveddy, Jaffna, Sri Lanka</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <h3 style="margin: 0 0 0.25rem; font-size: 1.15rem;">Send a Quick Internship Note</h3>
+            <p style="margin: 0 0 0.4rem; font-size: 0.85rem; color: var(--text-muted);">
+              Composes a ready-to-send email directly to megala0902@gmail.com.
+            </p>
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" type="text" required placeholder="e.g., Hiruni Perera" />
+            </div>
+            <div class="field">
+              <label for="sender-org">Company / Team (Optional)</label>
+              <input id="sender-org" type="text" placeholder="e.g., Engineering Team" />
+            </div>
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                rows="4"
+                required
+                placeholder="Share details about the internship role or interview availability..."
+              ></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Compose Email →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 Manimegalai Vijayarasa · BSc (Hons) in Information Technology</span>
+      <span>Built with semantic HTML, CSS &amp; vanilla JS · Press <span class="kbd">Ctrl K</span> to navigate</span>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project Case Study">
+    <div class="modal-panel" id="project-modal-content"></div>
+  </div>
+
+  <!-- Command Palette -->
+  <div class="modal-backdrop" id="palette-modal" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="palette-panel">
+      <input
+        class="palette-input"
+        id="palette-input"
+        type="text"
+        placeholder="Type a command, project, or action..."
+        autocomplete="off"
+      />
+      <div class="palette-results" id="palette-results"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
