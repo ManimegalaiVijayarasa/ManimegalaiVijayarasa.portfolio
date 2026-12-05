@@ -1,19 +1,19 @@
 :root {
-  --bg: #110b14;
-  --bg-elevated: #19111e;
-  --bg-card: #1f1526;
-  --bg-glass: rgba(17, 11, 20, 0.84);
-  --border: rgba(245, 233, 250, 0.09);
-  --border-strong: rgba(245, 233, 250, 0.18);
-  --text: #f7f2f8;
-  --text-muted: #c2b5cc;
-  --text-dim: #8f809c;
+  --bg: #221929;
+  --bg-elevated: #2b2033;
+  --bg-card: #32263b;
+  --bg-glass: rgba(34, 25, 41, 0.86);
+  --border: rgba(247, 238, 252, 0.11);
+  --border-strong: rgba(247, 238, 252, 0.22);
+  --text: #faf6fc;
+  --text-muted: #d1c4dc;
+  --text-dim: #a393b2;
   --accent: #fb7185;
-  --accent-soft: rgba(251, 113, 133, 0.15);
-  --on-accent: #160c1a;
+  --accent-soft: rgba(251, 113, 133, 0.16);
+  --on-accent: #1d1022;
   --teal: #c084fc;
-  --teal-soft: rgba(192, 132, 252, 0.14);
-  --shadow-lg: 0 24px 60px rgba(8, 4, 12, 0.65);
+  --teal-soft: rgba(192, 132, 252, 0.16);
+  --shadow-lg: 0 24px 60px rgba(12, 6, 18, 0.42);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -63,19 +63,6 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   transition: background-color var(--transition), color var(--transition);
-}
-
-/* Subtle architectural grid background */
-.bg-grid {
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(to right, var(--border) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse 80% 65% at 50% 18%, #000 35%, transparent 100%);
-  pointer-events: none;
 }
 
 .bg-glow {
