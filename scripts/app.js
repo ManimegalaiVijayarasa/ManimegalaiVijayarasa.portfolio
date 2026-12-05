@@ -491,6 +491,11 @@ function initEvents() {
     });
   }
 
+  const avatarEl = document.getElementById("hero-avatar");
+  if (avatarEl && PROFILE.avatar) {
+    avatarEl.innerHTML = `<img src="${PROFILE.avatar}" alt="${PROFILE.name}" />`;
+  }
+
   const githubSlot = document.getElementById("github-contact-slot");
   if (githubSlot && PROFILE.github) {
     githubSlot.innerHTML = `
