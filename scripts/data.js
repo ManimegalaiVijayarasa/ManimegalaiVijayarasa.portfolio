@@ -3,7 +3,7 @@ const PROFILE = {
   name: "Manimegalai Vijayarasa",
   shortName: "Manimegalai V.",
   initials: "MV",
-  avatar: "assets/profile.jpg",
+  avatar: "assets/profile.jpg?v=4",
   role: "Information Technology Undergraduate",
   seeking: "Software Engineering & IT Internship",
   university: "University of Vavuniya, Sri Lanka",
