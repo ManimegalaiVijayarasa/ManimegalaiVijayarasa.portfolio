@@ -1,18 +1,19 @@
 :root {
-  --bg: #0b0d10;
-  --bg-elevated: #12161c;
-  --bg-card: #151a22;
-  --bg-glass: rgba(11, 13, 16, 0.82);
-  --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
-  --text: #f3f1ec;
-  --text-muted: #9da6b5;
-  --text-dim: #6f7887;
-  --accent: #e5a93c;
-  --accent-soft: rgba(229, 169, 60, 0.14);
-  --teal: #2dd4bf;
-  --teal-soft: rgba(45, 212, 191, 0.12);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --bg: #110b14;
+  --bg-elevated: #19111e;
+  --bg-card: #1f1526;
+  --bg-glass: rgba(17, 11, 20, 0.84);
+  --border: rgba(245, 233, 250, 0.09);
+  --border-strong: rgba(245, 233, 250, 0.18);
+  --text: #f7f2f8;
+  --text-muted: #c2b5cc;
+  --text-dim: #8f809c;
+  --accent: #fb7185;
+  --accent-soft: rgba(251, 113, 133, 0.15);
+  --on-accent: #160c1a;
+  --teal: #c084fc;
+  --teal-soft: rgba(192, 132, 252, 0.14);
+  --shadow-lg: 0 24px 60px rgba(8, 4, 12, 0.65);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -24,20 +25,21 @@
 }
 
 [data-theme="light"] {
-  --bg: #faf8f4;
+  --bg: #fdf9fb;
   --bg-elevated: #ffffff;
   --bg-card: #ffffff;
-  --bg-glass: rgba(250, 248, 244, 0.86);
-  --border: rgba(20, 23, 28, 0.09);
-  --border-strong: rgba(20, 23, 28, 0.18);
-  --text: #14171c;
-  --text-muted: #4b5563;
-  --text-dim: #7b8494;
-  --accent: #b86e00;
-  --accent-soft: rgba(184, 110, 0, 0.1);
-  --teal: #0f766e;
-  --teal-soft: rgba(15, 118, 110, 0.1);
-  --shadow-lg: 0 24px 50px rgba(20, 23, 28, 0.1);
+  --bg-glass: rgba(253, 249, 251, 0.88);
+  --border: rgba(34, 18, 41, 0.09);
+  --border-strong: rgba(34, 18, 41, 0.18);
+  --text: #1c1222;
+  --text-muted: #574961;
+  --text-dim: #83738f;
+  --accent: #be185d;
+  --accent-soft: rgba(190, 24, 93, 0.1);
+  --on-accent: #ffffff;
+  --teal: #7c3aed;
+  --teal-soft: rgba(124, 58, 237, 0.1);
+  --shadow-lg: 0 24px 50px rgba(34, 18, 41, 0.1);
 }
 
 *,
@@ -232,7 +234,7 @@ button {
   padding: 0.38rem 0.85rem;
   border-radius: 999px;
   background: var(--teal-soft);
-  border: 1px solid rgba(45, 212, 191, 0.25);
+  border: 1px solid rgba(192, 132, 252, 0.28);
   color: var(--teal);
   font-size: 0.82rem;
   font-weight: 600;
@@ -244,14 +246,14 @@ button {
   height: 8px;
   border-radius: 50%;
   background: var(--teal);
-  box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.7);
+  box-shadow: 0 0 0 0 rgba(192, 132, 252, 0.7);
   animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.6); }
-  70% { box-shadow: 0 0 0 8px rgba(45, 212, 191, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(192, 132, 252, 0.6); }
+  70% { box-shadow: 0 0 0 8px rgba(192, 132, 252, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(192, 132, 252, 0); }
 }
 
 .hero-title {
@@ -303,7 +305,7 @@ button {
 
 .btn-primary {
   background: var(--accent);
-  color: #111317;
+  color: var(--on-accent);
 }
 
 .btn-primary:hover {
@@ -492,7 +494,7 @@ section {
 .filter-chip.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #111317;
+  color: var(--on-accent);
   font-weight: 600;
 }
 
@@ -504,7 +506,7 @@ section {
   padding: 0.75rem 1rem;
   border-radius: var(--radius-md);
   background: var(--accent-soft);
-  border: 1px solid rgba(229, 169, 60, 0.35);
+  border: 1px solid rgba(251, 113, 133, 0.35);
   margin-bottom: 1.5rem;
   font-size: 0.88rem;
 }

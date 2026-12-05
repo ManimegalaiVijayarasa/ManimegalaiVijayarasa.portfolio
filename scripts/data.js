@@ -49,7 +49,7 @@ const PROJECTS = [
     ],
     technologies: ["React Native", "Node.js", "Firebase", "Pinecone", "GroqAI API"],
     visualType: "ai-assistant",
-    accent: "#E5A93C",
+    accent: "#FB7185",
     screenshot: "",
     repoUrl: "https://github.com/ManimegalaiVijayarasa/MyUniPal",
     demoUrl: ""
